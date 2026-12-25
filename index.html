@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-theme="matrix">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SignalShell · Trueaminm</title>
+<meta name="description" content="SignalShell by Trueaminm — a bilingual terminal portfolio with interactive commands, a live waveform and four color themes.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="wrap top">
+ <div class="logo"><span class="bat" aria-hidden="true"></span>Trueaminm<span class="cursor" aria-hidden="true"></span></div>
+ <div class="controls">
+ <button id="theme" title="Change theme">◈ Matrix</button>
+ <button id="lang" lang="fa">فارسی</button>
+ <a href="https://github.com/Trueamin" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+ </div>
+ </div>
+</header>
+<main class="wrap">
+ <section class="terminal">
+ <div class="bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span id="path">guest@trueaminm: ~/profile</span><span>SignalShell</span></div>
+ <section class="hero">
+ <div class="intro">
+ <div class="prompt" dir="ltr"><b>guest</b>@<em>trueaminm</em> <span>~</span> $ whoami</div>
+ <h1>Trueaminm<span>.</span></h1>
+ <p id="bio"></p>
+ <div class="actions"><button id="work" class="primary" data-cmd="features"></button><button id="print" data-cmd="print"></button></div>
+ </div>
+ <div class="scope">
+ <div class="row"><span id="scopeLabel">SIGNAL / DEMO</span><button id="play" aria-pressed="false">Ⅱ Pause</button></div>
+ <canvas aria-hidden="true"></canvas>
+ <div class="row"><span class="key noisy" id="raw"></span><span class="key" id="clean"></span></div>
+ </div>
+ </section>
+ <div class="cmdline" dir="ltr">
+ <form id="shell" autocomplete="off">
+ <label for="command"><b>guest</b><span>@<em>trueaminm</em></span> ~ $</label>
+ <input id="command" placeholder="help" aria-label="Portfolio command" maxlength="64" spellcheck="false" autocapitalize="off">
+ <button type="submit" id="run">Run ↵</button>
+ </form>
+ <nav id="shortcuts" aria-label="Commands"></nav>
+ </div>
+ <div id="output" aria-live="polite"></div>
+ <div class="status"><span>◆ main</span><span id="state"></span><span id="product">SignalShell</span></div>
+ </section>
+ <footer><span id="tip"></span><a href="https://github.com/Trueamin" target="_blank" rel="noopener noreferrer">@Trueamin ↗</a></footer>
+</main>
+<noscript>Enable JavaScript for the interactive terminal. GitHub: github.com/Trueamin</noscript>
+<script src="app.js"></script>
+</body></html>
